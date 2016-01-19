@@ -12,7 +12,7 @@ This post contains the roadmap to the first release milestone '0.0.1-alpha' whic
 | Configuration | | Complete |
 | | YAML file configuration | Complete |
 | Diagnostics | | |
-| | Logging (serilog) | Complete |
+| | Logging (~~serilog~~) custom impl | Complete |
 | | Profiling | Not started |
 | | Metrics | In Progress |
 | Service provider | | Complete |
